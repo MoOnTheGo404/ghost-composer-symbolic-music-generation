@@ -1,0 +1,10 @@
+numpy
+pandas
+matplotlib
+pretty_midi
+music21
+torch
+scikit-learn
+tqdm
+nbconvert
+python-pptx
